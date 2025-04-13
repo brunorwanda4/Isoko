@@ -2,6 +2,7 @@
 
 # dependencies
 /node_modules
+
 /.pnp
 .pnp.*
 .yarn/*
@@ -19,6 +20,7 @@
 
 # production
 /build
+/dist
 
 # misc
 .DS_Store
@@ -30,7 +32,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # env files (can opt-in for commiting if needed)
-.env*
 
 # vercel
 .vercel
@@ -76,3 +77,4 @@ __pycache__/
 _*
 # '_' in src dir, ok.
 !src/**/_*
+config.bat
